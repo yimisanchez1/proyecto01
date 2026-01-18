@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Web: Formulario y Tablas - UTP</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header class="header">
+        <h1><i class="fas fa-code"></i> Formulario de Contacto con Experiencia Multimedia</h1>
+        <p>Práctica integrada: Desarrollo web responsivo con formularios, elementos multimedia y tablas avanzadas</p>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav class="menu">
+        <a href="#formulario">Formulario</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#tablas">Tablas</a>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        
+        <!-- SECCIÓN 1: FORMULARIO -->
+        <section id="formulario" class="seccion">
+            <h2><i class="fas fa-envelope"></i> Formulario de Contacto</h2>
+            
+            <form id="contactForm" class="formulario">
+                <!-- Campo Nombre -->
+                <div class="campo">
+                    <label for="nombre"><i class="fas fa-user"></i> Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ingresa tu nombre completo">
+                </div>
+                
+                <!-- Campo Email -->
+                <div class="campo">
+                    <label for="email"><i class="fas fa-envelope"></i> Correo electrónico:</label>
+                    <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+                </div>
+                
+                <!-- Campo Teléfono -->
+                <div class="campo">
+                    <label for="telefono"><i class="fas fa-phone"></i> Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" placeholder="9 dígitos (ej: 987654321)" title="Ingresa 9 dígitos">
+                </div>
+                
+                <!-- Campo Motivo -->
+                <div class="campo">
+                    <label for="motivo"><i class="fas fa-question-circle"></i> Motivo de contacto:</label>
+                    <select id="motivo" name="motivo" required>
+                        <option value="" disabled selected>Selecciona un motivo</option>
+                        <option value="consulta">Consulta general</option>
+                        <option value="soporte">Soporte técnico</option>
+                        <option value="cotizacion">Cotización</option>
+                        <option value="colaboracion">Colaboración</option>
+                    </select>
+                </div>
+                
+                <!-- Campo Mensaje -->
+                <div class="campo">
+                    <label for="mensaje"><i class="fas fa-comment"></i> Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+                
+                <!-- Botones -->
+                <div class="botones">
+                    <button type="submit" class="btn enviar"><i class="fas fa-paper-plane"></i> Enviar</button>
+                    <button type="reset" class="btn limpiar"><i class="fas fa-redo"></i> Limpiar</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- SECCIÓN 2: MULTIMEDIA -->
+        <section id="multimedia" class="seccion">
+            <h2><i class="fas fa-photo-video"></i> Contenido Multimedia</h2>
+            
+            <div class="multimedia-container">
+                <!-- Imagen -->
+                <div class="media-item">
+                    <h3><i class="fas fa-image"></i> Imagen Representativa</h3>
+                    <div class="media-content">
+                        <!-- CAMBIA ESTA RUTA POR TU IMAGEN -->
+                        <img src="images/desarrollo-web.jpg" alt="Desarrollo web" class="media-img">
+                    </div>
+                    <p>Ilustración de desarrollo web responsivo</p>
+                </div>
+                
+                <!-- Audio -->
+                <div class="media-item">
+                    <h3><i class="fas fa-music"></i> Audio de fondo</h3>
+                    <div class="media-content">
+                        <!-- CAMBIA ESTA RUTA POR TU MÚSICA -->
+                        <audio controls class="media-audio">
+                            <source src="media/musica.mp3" type="audio/mpeg">
+                            Tu navegador no soporta audio
+                        </audio>
+                    </div>
+                    <p>Música ambiental para concentración</p>
+                </div>
+                
+                <!-- Video -->
+                <div class="media-item">
+                    <h3><i class="fas fa-video"></i> Video de presentación</h3>
+                    <div class="media-content">
+                        <!-- CAMBIA ESTAS RUTAS POR TUS VIDEOS -->
+                        <video controls poster="images/desarrollo-web.jpg" class="media-video">
+                            <source src="media/video.mp4" type="video/mp4">
+                            <source src="media/video.webm" type="video/webm">
+                            Tu navegador no soporta video
+                        </video>
+                    </div>
+                    <p>Video demostrativo de desarrollo web</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: TABLAS -->
+        <section id="tablas" class="seccion">
+            <h1><i class="fas fa-table"></i> Creación y Estilización de Tablas Avanzadas</h1>
+            
+            <p class="intro">Esta sección presenta tres tablas con diferentes estructuras y propósitos, aplicando etiquetas semánticas HTML y estilos CSS modernos.</p>
+            
+            <!-- Tabla 1: Horario -->
+            <div class="tabla-container">
+                <h3><i class="fas fa-calendar-alt"></i> Tabla 1: Horario Académico</h3>
+                <table class="tabla">
+                    <caption>Horario Académico - Semestre 2023-II</caption>
+                    <thead>
+                        <tr>
+                            <th>Hora</th>
+                            <th>Lunes</th>
+                            <th>Martes</th>
+                            <th>Miércoles</th>
+                            <th>Jueves</th>
+                            <th>Viernes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>8:00 - 9:30</td>
+                            <td rowspan="2" class="destacado">Programación Web</td>
+                            <td>Base de Datos</td>
+                            <td rowspan="2" class="destacado">Programación Web</td>
+                            <td>Base de Datos</td>
+                            <td>Inglés Técnico</td>
+                        </tr>
+                        <tr>
+                            <td>9:30 - 11:00</td>
+                            <td>Matemática Discreta</td>
+                            <td>Matemática Discreta</td>
+                            <td>Investigación</td>
+                        </tr>
+                        <tr class="receso">
+                            <td>11:00 - 11:30</td>
+                            <td colspan="5">R E C E S O</td>
+                        </tr>
+                        <tr>
+                            <td>11:30 - 13:00</td>
+                            <td>Arquitectura</td>
+                            <td rowspan="2" class="destacado">Diseño UI/UX</td>
+                            <td>Arquitectura</td>
+                            <td rowspan="2" class="destacado">Diseño UI/UX</td>
+                            <td>Sistemas Operativos</td>
+                        </tr>
+                        <tr>
+                            <td>13:00 - 14:30</td>
+                            <td>Ética Profesional</td>
+                            <td>Ética Profesional</td>
+                            <td>Sistemas Operativos</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Tabla 2: Productos -->
+            <div class="tabla-container">
+                <h3><i class="fas fa-shopping-cart"></i> Tabla 2: Listado de Productos</h3>
+                <table class="tabla">
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio Unitario</th>
+                            <th>Cantidad</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Laptop Gamer Xtreme</td>
+                            <td>S/ 3,499.00</td>
+                            <td>1</td>
+                            <td>S/ 3,499.00</td>
+                        </tr>
+                        <tr>
+                            <td>Mouse Inalámbrico Pro</td>
+                            <td>S/ 89.90</td>
+                            <td>2</td>
+                            <td>S/ 179.80</td>
+                        </tr>
+                        <tr>
+                            <td>Teclado Mecánico RGB</td>
+                            <td>S/ 249.00</td>
+                            <td>1</td>
+                            <td>S/ 249.00</td>
+                        </tr>
+                        <tr>
+                            <td>Monitor 27" 4K</td>
+                            <td>S/ 1,299.00</td>
+                            <td>1</td>
+                            <td>S/ 1,299.00</td>
+                        </tr>
+                        <tr>
+                            <td>Audífonos Noise Cancelling</td>
+                            <td>S/ 349.00</td>
+                            <td>3</td>
+                            <td>S/ 1,047.00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3" class="total-label">TOTAL GENERAL</td>
+                            <td class="total">S/ 6,273.80</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+            
+            <!-- Tabla 3: Comparativa -->
+            <div class="tabla-container">
+                <h3><i class="fas fa-chart-bar"></i> Tabla 3: Comparativa de Smartphones</h3>
+                <div class="tabla-scroll">
+                    <table class="tabla">
+                        <thead>
+                            <tr>
+                                <th>Característica</th>
+                                <th>PhoneX Pro</th>
+                                <th>Galaxy Ultra</th>
+                                <th>Pixel Max</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pantalla</td>
+                                <td>6.7" Super Retina</td>
+                                <td>6.8" Dynamic AMOLED</td>
+                                <td>6.5" OLED 90Hz</td>
+                            </tr>
+                            <tr>
+                                <td>Procesador</td>
+                                <td>A16 Bionic</td>
+                                <td>Snapdragon 8 Gen 2</td>
+                                <td>Tensor G2</td>
+                            </tr>
+                            <tr>
+                                <td>Memoria RAM</td>
+                                <td>8 GB</td>
+                                <td>12 GB</td>
+                                <td>8 GB</td>
+                            </tr>
+                            <tr>
+                                <td>Almacenamiento</td>
+                                <td>256/512 GB</td>
+                                <td>256/512 GB/1 TB</td>
+                                <td>128/256 GB</td>
+                            </tr>
+                            <tr>
+                                <td>Cámara principal</td>
+                                <td>48+12+12 MP</td>
+                                <td>200+12+10 MP</td>
+                                <td>50+12 MP</td>
+                            </tr>
+                            <tr>
+                                <td>Batería</td>
+                                <td>4,500 mAh</td>
+                                <td>5,000 mAh</td>
+                                <td>4,300 mAh</td>
+                            </tr>
+                            <tr>
+                                <td>Precio</td>
+                                <td class="precio">S/ 4,199</td>
+                                <td class="precio">S/ 4,599</td>
+                                <td class="precio">S/ 3,899</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3><i class="fas fa-university"></i> Universidad Tecnológica del Perú</h3>
+                <p>Facultad de Ingeniería de Sistemas e Informática</p>
+                <p>Curso: Desarrollo Web Frontend</p>
+            </div>
+            
+            <div class="footer-col">
+                <h3><i class="fas fa-user-graduate"></i> Datos del Estudiante</h3>
+                <!-- CAMBIA ESTOS DATOS POR LOS TUYOS -->
+                <p><strong>Nombre:</strong> [Tu Nombre]</p>
+                <p><strong>Código:</strong> [Tu Código]</p>
+                <p><strong>Ciclo:</strong> [Tu Ciclo]</p>
+            </div>
+            
+            <div class="footer-col">
+                <h3><i class="fas fa-map-marker-alt"></i> Contacto</h3>
+                <p><i class="fas fa-phone"></i> (01) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@utp.edu.pe</p>
+                <p><i class="fas fa-globe"></i> www.utp.edu.pe</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2023 Universidad Tecnológica del Perú - Práctica Integrada</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
